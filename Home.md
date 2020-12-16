@@ -1,3 +1,3 @@
 Welcome to the test-prj wiki!
 
-[Link](testpage) to test page.
+[Link](Test-page) to test page.
